@@ -1,0 +1,10 @@
+/target
+# Atomic scene saving leaves these next to the scene
+*.bak
+*.tmp
+# Scene saved by Ctrl+S in the project root (your own work, not the examples)
+/scene.vscene
+# Local tooling / editors
+.freebuff/
+.vscode/
+.idea/

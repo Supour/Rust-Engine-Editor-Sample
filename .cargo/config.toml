@@ -1,0 +1,5 @@
+# rust-lld linker (ships with the Rust toolchain): a COFF linker compatible
+# with link.exe but much faster, especially when generating debug symbols.
+# No separate LLVM install required.
+[target.x86_64-pc-windows-msvc]
+linker = "rust-lld.exe"

@@ -1,0 +1,10 @@
+RUSTENGINE_SCENE|2
+# SELECTED|index (- = none)
+SELECTED|-
+# OBJ|source|visible|name_hex|px|py|pz|qx|qy|qz|qw|sx|sy|sz|parent_index
+OBJ|G|1|47726f756e64|0|0|0|0|0|0|1|1|1|1|-
+OBJ|P:1|1|43756265|0|0.5|0|0|0|0|1|1|1|1|-
+OBJ|P:2|1|537068657265|2.5|0.5|0|0|0|0|1|1|1|1|-
+OBJ|P:3|1|43796c696e646572|-2.5|0.5|0|0|0|0|1|1|1|1|-
+OBJ|P:4|1|436f6e65|0|0.5|-2.5|0|0|0|1|1|1|1|-
+# CAMERA|0|3.5|7|0|0.5|0

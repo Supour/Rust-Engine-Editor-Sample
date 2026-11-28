@@ -1,0 +1,40 @@
+[package]
+name = "motor"
+version = "0.1.0"
+edition = "2021"
+description = "Small, optimized wgpu 26 PBR renderer and scene editor, designed to be extended with AI coding agents"
+readme = "README.md"
+license = "MIT"
+publish = false
+
+[dependencies]
+wgpu = "26"
+winit = "0.30"
+pollster = "0.4"
+env_logger = "0.11"
+bytemuck = { version = "1", features = ["derive"] }
+glam = "0.30"
+# Loading of .gltf / .glb (includes PNG and JPEG decoding with the `import` feature).
+gltf = { version = "1", features = ["KHR_texture_transform"] }
+serde_json = "1"
+# Skybox: panorama loading (.hdr Radiance, .png, .jpg) and conversion to f16.
+image = { version = "0.25", default-features = false, features = ["hdr", "png", "jpeg"] }
+half = "2"
+# Mesh simplification by edge collapse (quadrics) for the LOD levels.
+# Compiles meshoptimizer's C++ code: needs a C++ toolchain (on Windows, the Visual Studio Build Tools that Rust already uses).
+meshopt = "0.4"
+# Smoothed TrueType font for the UI (pure Rust, no C to compile).
+fontdue = "0.9"
+# Native file picker to import models from the editor.
+rfd = "0.15.4"
+
+# Maximum performance in `cargo run --release` (slower to compile).
+[profile.release]
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+strip = true
+
+# In debug mode, optimize the dependencies (decoding textures in debug would be extremely slow).
+[profile.dev.package."*"]
+opt-level = 3
